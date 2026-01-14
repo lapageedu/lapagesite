@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="fr">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>Contact</title>
+		<link rel="stylesheet" href="style.css">
+	</head>
+	<body>
+		<header class="header">
+			<div class="logo">
+				<img src="image.jpg" alt="la photo"> <br>
+				<span><strong>LaPageEdu,</strong><br> 
+			 Plateforme d'apprentissage <br>dédiée 
+			 à l’éducation numérique.</span>
+			</div>
+			<div class="menu-toggle" id="menu-toggle">☰</div>
+			
+			<nav class="nav" id="nav">
+				<a href="index.html">Accueil</a>
+				<a href="apropos.html">À propos</a>
+				<a href="services.html">Services</a>
+				<a href="contact.html">Contact</a>
+				<a href="cours.html">Cours</a>
+			</nav>
+		</header>
+		
+		<article class="article" id="article">
+				<h1>Contactez-nous</h1>
+				<p class="tab justifier">Vous avez
+				des questions, des suggestions ou 
+				souhaitez collaborer avec <strong>LaPageEdu?</strong>
+				Notre équipe est à votre écoute 
+				et s’engage à vous répondre 
+				dans les meilleurs délais.
+				</p>
+			</article>
+		
+		<main class="conteneur" id="conteneur">
+			
+			
+			<section class="section" id="section">
+				<h1 class="contact">Pourquoi nous contacter ?</h1>
+				<p>
+			<ul>
+			<li>Demande d’informations sur nos services</li>
+			<li>Inscription ou accompagnement pédagogique</li>
+			<li>Partenariat éducatif ou institutionnel</li>
+			<li>Assistance technique liée à la plateforme</li>
+			<li>Suggestions ou réclamations</li>
+			</ul>
+			</p>
+			</section>
+			
+			<section class="section" id="section">
+			<h1 class="contact">Coordonnées</h1>
+			<p>
+			<ul>
+			<li>LaPageEdu</li>
+			<li>Jean Eddy Pagenel</li>
+			<li>lapageedu1@gmail.com</li>
+			<li>+509 3814 6245/ 3570 9507</li>
+			<li>Madame Combe, Cayes, Sud,Haïti</li>
+			</ul>
+			<p/>
+			</section>
+			
+			<section class="section" id="section">
+			<h1 class="contact">Formulaire de contact</h1>
+			<p class="tab justifier">Veuillez remplir le formulaire
+			ci-dessous en fournissant des informations exactes afin 
+			de faciliter le traitement de votre demande :</p>
+			
+			<form class="form">
+				<input type="text" placeholder="votre Nom et Prénom"><br><br>
+				<input type="email" placeholder="votre email"><br><br>
+				<textarea type="text" cols="10" rows="3" placeholder="Laissez-nous un message"></textarea><br><br>
+				<button type="submit" value="Envoyer">Envoyer</button>
+			</form>
+			
+			<p class="tab justifier">Les informations 
+			recueillies sont strictement confidentielles
+			et utilisées uniquement dans le 
+			cadre de la communication
+			avec <strong>LaPageEdu</strong>.</p>
+			</section>
+		</main>
+		<footer class="footer">LaPageEdu: &copy 2026. Tous droits réservés.</footer>
+	
+			<script>
+const toggle = document.getElementById("menu-toggle");
+const nav = document.getElementById("nav");
+
+toggle.addEventListener("click", () => {
+nav.classList.toggle("active");
+});
+</script>
+
+	
+	</body>
+
+</html>
